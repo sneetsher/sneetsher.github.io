@@ -31,7 +31,7 @@ comments: true
 
     {% highlight css %}
     /* CSS selectors */
-    dir=rtl],
+    [dir=rtl],
     :dir(rtl) /* ff-only :/ */
     {
       /* CSS properties */
@@ -70,10 +70,10 @@ comments: true
     margin-script-top: x;
     float: script-start;
 
-    /* There is no equivalent to HTML dir="auto" in CSS */
+    /* There is no equivalent to HTML dir="auto" in CSS, or at least support for :dir() */
 
     /* Or if possible to get generic solution, by allowing 
-    variables in CSS values & properties like in SCSS
+    variables in CSS properties beside values like in SCSS
     (or let's say scss on the fly) */
     {% endhighlight %}
 
